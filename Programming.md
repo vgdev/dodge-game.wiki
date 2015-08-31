@@ -2,6 +2,9 @@
 
 ## How do I ____?
 
+### ...output to the console?
+- Use `trace("Game over! You died " + deaths + " times! What a loser!");`
+
 ### ...move something or change the graphics?
 - Every class that extends `ABST_Prop` will have a `public MovieClip` object called `mc_object`.
 - To translate, change `mc_object.x` and `mc_object.y`. `(0,0)` is the middle of the screen. `-x` is left, `-y` is up. The game is `800x600` pixels in size.
