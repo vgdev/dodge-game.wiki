@@ -53,6 +53,11 @@ An abstract class implementing the core functionalities for an obstacle.
 
 It is given a `JSON` object in its constructor (`_params`) that it will use with `setParam()` to set itself up. It is managed by `ObstacleManager` and queued up to be spawned in `ObstacleTimeline`.
 
-
 ### `Player extends ABST_Prop`
 The class that handles the player, including listening for `W A S D Shift` keyboard presses.
+
+### `Engine`
+Keeps track of high-level game state (such as menu or game), and provides the primary `step` firer based on `Event.ENTER_FRAME`.
+
+### `ContainerGame`
+Manages the higher-level game elements, such as `Player` and `ObstacleManager`.
