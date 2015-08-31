@@ -35,7 +35,7 @@
 - A `MovieClip` is essentially the graphic that's being displayed. It has built-in features such as `x`, `y`, and `rotation`.
 
 ### How do I fix "Type was not found or was not a compile-time constant"?
-- Try importing the thing it can't find. Go to the top right after the first `{` and type `import ` and then the name of the thing you're trying to use. FlashDevelop should auto-complete it.
+- Try importing the thing it can't find. Go to the top immediately after the first `{` and type `import ` and then the name of the thing you're trying to use. FlashDevelop should auto-complete it.
 
 ### Why is `x`, `y`, `rotation`, etc. not defined?
 - You need to use `mc_object` to get these variables. Many are listed below.
