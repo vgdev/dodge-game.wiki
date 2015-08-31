@@ -48,13 +48,19 @@ An abstract class containing useful functions for all game objects.
 
 It is updated every frame (30/sec) by calling `step()`, and the object is removed if `completed` is set to `true`. The actual `MovieClip` graphic object associated with this `ABST_Prop` is `mc_object`.
 
+### `Player extends ABST_Prop`
+The class that handles the player, including listening for `W A S D Shift` keyboard presses.
+
 ### `ABST_Obstacle extends ABST_Prop`
 An abstract class implementing the core functionalities for an obstacle.
 
 It is given a `JSON` object in its constructor (`_params`) that it will use with `setParam()` to set itself up. It is managed by `ObstacleManager` and queued up to be spawned in `ObstacleTimeline`.
 
-### `Player extends ABST_Prop`
-The class that handles the player, including listening for `W A S D Shift` keyboard presses.
+### `ObstacleManager`
+Updates all of the game's `ABST_Obstacle` objects. Uses `ObstacleTimeline` to figure out what obstacles to spawn, and when to spawn them.
+
+### `ObstacleTimeline`
+Keeps track of the obstacles to be spawned in a level.
 
 ### `Engine`
 Keeps track of high-level game state (such as menu or game), and provides the primary `step` firer based on `Event.ENTER_FRAME`.
