@@ -3,7 +3,7 @@
 ## How do I ____?
 
 ### ...output to the console?
-- Use `trace("Game over! You died " + deaths + " times! What a loser!");`
+- Use `trace("Game over! You died " + deaths + " time(s)! What a loser!");`
 
 ### ...move something or change the graphics?
 - Every class that extends `ABST_Prop` will have a `public MovieClip` object called `mc_object`.
