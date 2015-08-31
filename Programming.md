@@ -59,6 +59,8 @@ It is given a `JSON` object in its constructor (`_params`) that it will use with
 ### `ObstacleManager`
 Updates all of the game's `ABST_Obstacle` objects. Uses `ObstacleTimeline` to figure out what obstacles to spawn, and when to spawn them.
 
+For some reason, also checks if the `Player` has collided with a deadly obstacle. Why is that? We should move that to `ABST_Obstacle`...
+
 ### `ObstacleTimeline`
 Keeps track of the obstacles to be spawned in a level.
 
