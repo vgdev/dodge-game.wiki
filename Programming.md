@@ -8,7 +8,7 @@
 ### ...move something or change the graphics?
 - Every class that extends `ABST_Prop` will have a `public MovieClip` object called `mc_object`.
 - To translate, change `mc_object.x` and `mc_object.y`. `(0,0)` is the middle of the screen. `-x` is left, `-y` is up. The game is `800x600` pixels in size.
-- To affect velocity, change `mc_object.dx` and `mc_object.dy`.
+- To affect velocity, change `dx` and `dy` (don't use `mc_object`).
 - To rotate, change `mc_object.rotation` to a value in degrees from `0` (right) to `360`.
 - To scale, change `mc_object.scaleX` and `mc_object.scaleY`. A value of `-1` reflects the image.
 - To affect transparency, change `mc_object.alpha` to a value in `[0, 1]`.
